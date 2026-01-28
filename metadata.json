@@ -1,0 +1,8 @@
+{
+  "name": "ระบบลงเวลาการปฏิบัติงาน ศูนย์ส่งเสริมสุขภาพแผนไทย \"กมลาศรม\"",
+  "description": "Professional time and attendance tracking system with geolocation, device security, and AI-powered reporting.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
